@@ -1,24 +1,5 @@
 vim.keymap.set('n', 'gd', function() vim.lsp.buf.definition() end)
 
-vim.lsp.config['ruby-lsp'] = {
-  cmd = { "ruby-lsp" },
-  filetypes = { "ruby" },
-  root_markers = { "Gemfile", ".git" },
-  init_options = {
-    addonSettings = {
-      ["Ruby LSP Rails"] = {
-        enablePendingMigrationsPrompt = false,
-      },
-    },
-  },
-}
-
-vim.lsp.config["vtsls"] = {
-  cmd = { "vtsls", "--stdio" },
-  filetypes = { "typescript", "javascript", "typescriptreact", "javascriptreact" },
-  root_markers = { "package.json", ".git" },
-}
-
 vim.api.nvim_create_autocmd('LspAttach', {
   group = vim.api.nvim_create_augroup('my.lsp', {}),
   callback = function(ev)
@@ -51,4 +32,4 @@ vim.api.nvim_create_autocmd('LspAttach', {
   end,
 })
 
-vim.lsp.enable({ "ruby-lsp", "vtsls" })
+vim.lsp.enable({ "ruby_lsp", "tsc", "eslint" })

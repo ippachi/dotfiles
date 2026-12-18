@@ -11,6 +11,7 @@ vim.opt.undofile = true
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
 vim.opt.cursorline = true
+vim.opt.background = "dark"
 
 vim.diagnostic.config({ virtual_text = true })
 vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float, {
