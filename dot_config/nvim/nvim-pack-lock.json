@@ -16,6 +16,10 @@
       "rev": "af9d944f1975414b5642cc189fb80af65f04d547",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
+    "hunk.nvim": {
+      "rev": "0c75192802f2a12020155cdb92a0f7b723cef499",
+      "src": "https://github.com/julienvincent/hunk.nvim"
+    },
     "kanagawa.nvim": {
       "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
       "src": "https://github.com/rebelot/kanagawa.nvim"
@@ -27,6 +31,10 @@
     "mini.trailspace": {
       "rev": "50b96b876a3d599d7d61696ba947ac02f890ab74",
       "src": "https://github.com/nvim-mini/mini.trailspace"
+    },
+    "nui.nvim": {
+      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+      "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-lint": {
       "rev": "232133d6aac0863e839abd81260c37da4c03f051",

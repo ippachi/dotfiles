@@ -12,7 +12,9 @@ vim.pack.add({
   { src = "https://github.com/mfussenegger/nvim-lint" },
   { src = "https://github.com/lewis6991/gitsigns.nvim" },
   { src = 'https://github.com/neovim/nvim-lspconfig' },
-  { src = "https://github.com/folke/snacks.nvim" }
+  { src = "https://github.com/folke/snacks.nvim" },
+  { src = "https://github.com/julienvincent/hunk.nvim" },
+  { src = "https://github.com/MunifTanjim/nui.nvim" }
 })
 
 -- diffview-plus
